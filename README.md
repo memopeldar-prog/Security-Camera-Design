@@ -1,2 +1,2 @@
 # Security-Camera-Design
-Security Camera Project
+  Guide to BUILDING Your Own Security Camera: https://www.mediafire.com/file/lkk60rk5iselfnj/Solar_Sentinel_Design_EN_v2.pdf/file — Featuring Our Military-Grade Security Camera Mobile App Andoriid Supported APK https://www.mediafire.com/file/fhwd1qqbvc9jpve/CCTV-Soldier-051241a.apk/file Information on private security cameras and military-grade cameras was written by Mehmet Studio.
